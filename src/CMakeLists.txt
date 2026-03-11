@@ -1,11 +1,12 @@
-cmake_minimum_required(VERSION 3.13)
+add_executable(micromouse
+  mpu9250TEST.c
+)
 
-include(pico_sdk_import.cmake)
+target_link_libraries(micromouse
+  pico_stdlib
+  hardware_i2c
+)
 
-project(start C CXX ASM)
-
-pico_sdk_init()
-
-add_subdirectory(src)
-
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+pico_enable_stdio_usb(micromouse 1)   # Включаем USB
+pico_enable_stdio_uart(micromouse 0)  # Отключаем UART
+pico_add_extra_outputs(micromouse)
