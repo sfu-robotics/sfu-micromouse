@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 #include "pico/stdlib.h"
 #include "hardware/i2c.h"
@@ -18,7 +17,7 @@
 int main() {
     // Инициализация stdio для вывода в консоль
     stdio_init_all();
-    sleep_ms(2000); // Ждем подключения консоли
+    sleep_ms(2000); // Ждем подключения консоли:
 
     printf("MPU9250 Scanner starting...\n");
 
