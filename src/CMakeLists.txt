@@ -4,8 +4,6 @@ add_executable(micromouse
 
 target_link_libraries(micromouse
   pico_stdlib
-  # hardware_gpio
-  # pico_multicore
 )
 
 pico_enable_stdio_usb(micromouse 1)   # Включаем USB
